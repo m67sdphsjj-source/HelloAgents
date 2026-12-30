@@ -6,7 +6,7 @@ annotated-types==0.8.0
 anthropic==1.11.0
 anyio==4.15.1
 attrs==26.1.0
-certifi==2026.7.22
+certifi==2026.10.18
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
 charset-normalizer==3.5.2
 click==8.5.0
@@ -16,7 +16,7 @@ distro==1.9.0
 docstring-parser==0.18.0
 fastapi==0.142.2
 fastembed==0.8.1
-filelock==4.0.12
+filelock==4.3.0
 flatbuffers==25.12.19
 fsspec==2026.9.0
 google-auth==2.60.0
@@ -47,14 +47,14 @@ mmh3==5.3.1
 numpy==2.5.3
 onnxruntime==1.30.0
 openai==1.109.1
-opentelemetry-api==1.45.0
+opentelemetry-api==1.45.2
 packaging==26.3
-pillow==12.3.0
+pillow==13.0.0
 pluggy==1.6.0
 portalocker==3.2.0
 protobuf==7.36.2
 py-rust-stemmers==0.1.8
-pyasn1==0.6.4
+pyasn1==0.6.5
 pyasn1-modules==0.4.2
 pycparser==3.0 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
 pydantic==2.13.5
